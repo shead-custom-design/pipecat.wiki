@@ -1,1 +1,1 @@
-You can see the full Pipecat documentation with tutorials at http://pipecat.readthedocs.io ... for questions, comments, or suggestions, get in touch with Tim at https://gitter.im/tshead/pipecat.
+You can see the full Pipecat documentation with tutorials at http://pipecat.readthedocs.io ... for questions, comments, or suggestions, get in touch with Tim at https://gitter.im/shead-custom-design/pipecat.
