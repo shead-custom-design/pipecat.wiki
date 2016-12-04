@@ -1,5 +1,5 @@
-* [![Build Status](https://img.shields.io/travis/tshead/pipecat/master.svg)](https://travis-ci.org/tshead/pipecat/branches)
-* [![Coverage](https://img.shields.io/coveralls/tshead/pipecat.svg)](https://coveralls.io/r/tshead/pipecat?branch=master)
+* [![Build Status](https://img.shields.io/travis/shead-custom-design/pipecat/master.svg)](https://travis-ci.org/shead-custom-design/pipecat/branches)
+* [![Coverage](https://img.shields.io/coveralls/shead-custom-design/pipecat.svg)](https://coveralls.io/r/shead-custom-design/pipecat?branch=master)
 
 <!-- PyPI has temporarily stopped reporting downloads
 * [![Downloads / Month](https://img.shields.io/pypi/dm/pipecat.svg)](https://pypi.python.org/pypi/pipecat)
