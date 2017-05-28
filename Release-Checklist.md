@@ -7,9 +7,7 @@
 * Tag the release commit with `git tag -a vX.Y.Z -m “Pipecat version X.Y.Z"`
 * Push the release tag with `git push origin vX.Y.Z`
 * Add release notes in github.
-* Build the new source release: `$ python setup.py sdist`
-* Upload the newly created `pipecat.egg-info/PKG_INFO` to PyPI as metadata.
-* Upload the new `dist/pipecat-X.Y.Z.tar.gz` to PyPI.
+* Build the new source release and upload it to PyPi: `$ python setup.py sdist upload -r pypitest`
 * Bump `pipecat.__version__` to a new development version number "X.Y.Z-dev".
 * Remove any features that were deprecated in the new release.
 * Post details to gitter.
